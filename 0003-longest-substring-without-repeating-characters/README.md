@@ -17,7 +17,7 @@
 <strong>Explanation:</strong> The answer is &quot;b&quot;, with the length of 1.
 </pre>
 
-<p><strong class="example">Example 3:</strong></p>
+<p><strong class="examples">Example 3:</strong></p>
 
 <pre>
 <strong>Input:</strong> s = &quot;pwwkew&quot;
