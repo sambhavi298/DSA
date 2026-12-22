@@ -1,0 +1,29 @@
+/*
+ * 13. Roman to Integer (Easy)
+ *
+ * Add each symbol's value, but if a symbol is smaller than the one right after it, subtract it instead (that is the IV / IX / XL style).
+ *
+ * Time O(n), space O(1).
+ */
+class Solution {
+    public int romanToInt(String s) {
+        int total = 0;
+        for (int i = 0; i < s.length(); i++) {
+            int cur = val(s.charAt(i));
+            if (i + 1 < s.length() && cur < val(s.charAt(i + 1))) total -= cur;
+            else total += cur;
+        }
+        return total;
+    }
+    private int val(char c) {
+        switch (c) {
+            case 'I': return 1;
+            case 'V': return 5;
+            case 'X': return 10;
+            case 'L': return 50;
+            case 'C': return 100;
+            case 'D': return 500;
+            default: return 1000;
+        }
+    }
+}
