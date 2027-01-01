@@ -1,0 +1,24 @@
+/*
+ * 509. Fibonacci Number (Easy)
+ *
+ * Iterative bottom-up: keep only the last two values and roll them forward.
+ *
+ * Time O(n), space O(1).
+ */
+class Solution {
+    public int fib(int n) {
+        if (n <= 1) {
+            return n;
+        }
+
+        int a = 0, b = 1;
+
+        for (int i = 2; i <= n; i++) {
+            int c = a + b;
+            a = b;
+            b = c;
+        }
+
+        return b;
+    }
+}
